@@ -1,6 +1,6 @@
 tracks:
   - name: stable
-    baseImage: python:3.15.2-alpine3.24@sha256:0f9552bb28711333da16915ec146f5e6bb44a7fdac9ced15dc17c2e0206346dd
+    baseImage: python:3.15.3-alpine3.24@sha256:5ad87ff2d6e1053225dd1aeac547b84c7112a93b1330fe63e528516c1047113e
     upstream:
       datasource: pypi
       depName: gallery-dl
