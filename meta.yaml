@@ -4,7 +4,7 @@ tracks:
     upstream:
       datasource: pypi
       depName: gallery-dl
-      version: "1.32.22"
+      version: "1.32.23"
     tags:
       - "${version}"
       - "${major}"
